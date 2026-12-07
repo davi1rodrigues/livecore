@@ -83,5 +83,6 @@ Preencher antes da apresentação com dados verdadeiros do grupo. Não atribuir 
 - [ ] Rodar `npm run check` e iniciar a aplicação com `npm start`.
 - [ ] Validar login, CRUD de produções/cenas e isolamento entre contas.
 - [ ] Testar captura e gravação no navegador/maquina da apresentação; conceder permissões antes.
-- [ ] Criar o repositório GitHub exigido, revisar os arquivos e registrar contribuições reais do grupo.
+- [x] Publicar o código e a documentação no repositório GitHub: https://github.com/davi1rodrigues/livecore (o `.env` foi excluído).
+- [ ] Registrar contribuições reais de cada integrante no histórico do grupo.
 - [ ] Não afirmar suporte RTMP ou transmissão externa.
