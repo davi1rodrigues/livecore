@@ -33,3 +33,7 @@ O arquivo `schema.sql` define como criar o banco `livecore` e as tabelas `users`
 
 ## Entrega escolar e próximos passos
 O roteiro de planejamento e apresentação está em `PLANEJAMENTO-E-APRESENTACAO.md`. O código e a documentação estão publicados em https://github.com/davi1rodrigues/livecore. Antes da apresentação, preencher integrantes e contribuições reais, confirmar a aprovação da referência escolhida com o professor e fazer uma demonstração funcional. Não afirmar que a versão é equivalente ao OBS nem que oferece RTMP.
+
+## Slides da apresentação
+Arquivo PowerPoint: [`docs/LiveCore-Studio-Apresentacao.pptx`](docs/LiveCore-Studio-Apresentacao.pptx). O arquivo reúne os sete slides para apresentação em aula.
+
