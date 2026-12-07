@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1018">
+  <meta name="description" content="Organize suas produções ao vivo com o LiveCore Studio.">
+  <title>LiveCore Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="LiveCore Studio início">
+      <span class="brand-mark" aria-hidden="true">L</span>
+      <span class="brand-word">LiveCore<span>STUDIO</span></span>
+    </a>
+    <nav class="top-nav" aria-label="Navegação principal">
+      <button id="home" class="nav-button"><span aria-hidden="true">▦</span> Produções</button>
+      <button id="profile" class="nav-button"><span class="avatar-mini" aria-hidden="true">P</span> Perfil</button>
+      <button id="logout" class="nav-button nav-quiet"><span aria-hidden="true">↗</span> Sair</button>
+    </nav>
+    <span id="status" class="environment"><span class="status-dot"></span> AMBIENTE LOCAL</span>
+  </header>
+  <main id="app" class="app-main"></main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
