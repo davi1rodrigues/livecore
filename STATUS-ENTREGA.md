@@ -19,7 +19,7 @@ Sim. Conectei ao MySQL local usando a configuração do projeto, sem exibir cred
 | README, tecnologias, execução, API e schema | Documentados no README e `schema.sql`; nomes dos integrantes ainda faltam. |
 | Planejamento, requisitos, regras, arquitetura e modelagem | Preparados em `PLANEJAMENTO-E-APRESENTACAO.md`. |
 | Divisão de tarefas e contribuições dos integrantes | Tabela pronta, mas precisa de nomes e contribuições reais do grupo. |
-| Git/GitHub e entrega por repositório | Não concluído: esta pasta não está inicializada como repositório Git e não há remoto publicado. |
+| Git/GitHub e entrega por repositório | Repositório público criado pelo usuário e agora preenchido com código, README, schema, planejamento e status: https://github.com/davi1rodrigues/livecore. A pasta local não está conectada como checkout Git. |
 | Apresentação: referência, funções, funcionamento, arquitetura, desafios e contribuições | Roteiro preparado; é preciso ensaiar com banco, navegador e mídia funcionando. Cada integrante deve explicar sua contribuição real. |
 
 ## Alterações feitas nesta continuação
@@ -28,6 +28,7 @@ Sim. Conectei ao MySQL local usando a configuração do projeto, sem exibir cred
 - Regra na interface para impedir que a última cena seja removida.
 - README atualizado para descrever o escopo real, o estado do banco, as rotas de cena e os limites de transmissão.
 - Planejamento, modelo de dados, tabela de responsabilidades e roteiro de demonstração em `PLANEJAMENTO-E-APRESENTACAO.md`.
+- Arquivos do projeto publicados no repositório GitHub indicado pelo usuário. A listagem foi conferida e não contém `.env`.
 
 ## Validações executadas
 
@@ -43,5 +44,5 @@ O projeto não transmite por RTMP; Preview e Program não são saídas de vídeo
 
 1. Preencher no README e no planejamento os nomes dos integrantes e contribuições verdadeiras.
 2. Confirmar com o professor a referência OBS Studio.
-3. Criar o repositório GitHub requerido, revisar se nenhum segredo foi incluído e registrar contribuições reais.
+3. Registrar contribuições reais dos integrantes no material e nos commits do grupo.
 4. Ensaiar a demonstração com banco e permissões de câmera/tela disponíveis.
