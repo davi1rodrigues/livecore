@@ -26,10 +26,10 @@ HTML/CSS/JS -> API REST Express/JSON -> MySQL. Consultas parametrizadas e acesso
 Rotas após login exigem Authorization: Bearer TOKEN. Respostas JSON, erros 400/401/404/409/500 conforme operação.
 
 ## Banco de dados
-O arquivo `schema.sql` **define como criar** o banco `livecore` e as tabelas `users`, `productions`, `scenes` e `sources`. Isso não confirma que o MySQL esteja instalado, ligado ou que o banco já tenha sido criado na máquina. Configure `.env` a partir de `.env.example`, execute o script no MySQL e só então inicie o servidor.
+O arquivo `schema.sql` define como criar o banco `livecore` e as tabelas `users`, `productions`, `scenes` e `sources`. O banco local do projeto foi conectado e verificado; em outro computador, configure `.env` a partir de `.env.example`, execute o script no MySQL e então inicie o servidor.
 
 ## Validação
 `npm run check` verifica a sintaxe do servidor e do JavaScript do navegador. O teste funcional exige um MySQL acessível e validação no navegador com as permissões de mídia concedidas. Não declare os testes de cadastro, persistência, captura ou gravação como concluídos antes de executá-los.
 
 ## Entrega escolar e próximos passos
-O roteiro de planejamento e apresentação está em `PLANEJAMENTO-E-APRESENTACAO.md`. Antes da entrega, preencher integrantes e contribuições reais, confirmar a aprovação da referência escolhida com o professor, executar o banco e fazer uma demonstração funcional. A atividade exige entrega em repositório GitHub; este diretório ainda não está inicializado como repositório e não há remoto publicado. Não afirmar que a versão é equivalente ao OBS nem que oferece RTMP.
+O roteiro de planejamento e apresentação está em `PLANEJAMENTO-E-APRESENTACAO.md`. O código e a documentação estão publicados em https://github.com/davi1rodrigues/livecore. Antes da apresentação, preencher integrantes e contribuições reais, confirmar a aprovação da referência escolhida com o professor e fazer uma demonstração funcional. Não afirmar que a versão é equivalente ao OBS nem que oferece RTMP.
